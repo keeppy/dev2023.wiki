@@ -1,9 +1,9 @@
 ## Welcome to the dev2023 wiki!
 
-### Keyboard Hook
+### Keyboard Hook (SWT)
 ```
 public void startKeyboardHook(){
-    keyboardHook = new GlobalKeyboardHook(true); // Use false here to switch to hook instead of raw input
+    keyboardHook = new GlobalKeyboardHook(true); 
 
     for (Entry<Long, String> keyboard : GlobalKeyboardHook.listKeyboards().entrySet()) {
         System.out.format("%d: %s\n", keyboard.getKey(), keyboard.getValue());
